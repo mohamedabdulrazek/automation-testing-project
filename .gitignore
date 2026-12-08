@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# Allure raw results (generated on every run, never committed)
+allure-results/
+
+# Logs
+logs/
+*.log
+
+# IDE / OS noise
+.idea/
+*.iml
+.vscode/
+.DS_Store
