@@ -1,0 +1,43 @@
+{
+  "validLogin": [
+    {
+      "username": "Admin",
+      "password": "admin123",
+      "expectedUrlFragment": "/dashboard/index",
+      "expectedHeader": "Dashboard"
+    }
+  ],
+  "invalidLogin": [
+    {
+      "username": "InvalidUser",
+      "password": "WrongPassword123",
+      "expectedError": "Invalid credentials"
+    }
+  ],
+  "emptyLogin": [
+    {
+      "expectedError": "Required"
+    }
+  ],
+  "existingEmployee": [
+    {
+      "employeeName": "Peter Mac Anderson"
+    }
+  ],
+  "nonExistingEmployee": [
+    {
+      "employeeName": "Zzyzx Qwertyuiop"
+    }
+  ],
+  "newEmployee": [
+    {
+      "firstName": "Automation",
+      "lastName": "Tester"
+    }
+  ],
+  "sidebarMenu": [
+    {
+      "expectedItems": "Admin,PIM,Leave,Time,Recruitment,My Info,Performance,Dashboard,Directory"
+    }
+  ]
+}
