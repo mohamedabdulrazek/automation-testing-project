@@ -10,7 +10,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-/** Loads testdata.json and gives each block to the DataProviders. */
 public final class JsonDataReader {
 
     private static final String DATA_FILE = "testdata/testdata.json";

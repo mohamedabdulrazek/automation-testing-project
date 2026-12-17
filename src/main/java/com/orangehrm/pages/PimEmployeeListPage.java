@@ -10,7 +10,6 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import java.util.List;
 import java.util.stream.Collectors;
 
-/** PIM > Employee List (/web/index.php/pim/viewEmployeeList) */
 public class PimEmployeeListPage extends BasePage {
 
     private static final By EMPLOYEE_NAME_INPUT = By.cssSelector("input[placeholder='Type for hints...']");

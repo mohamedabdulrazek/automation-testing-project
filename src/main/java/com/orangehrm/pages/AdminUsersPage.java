@@ -9,7 +9,6 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import java.util.List;
 import java.util.stream.Collectors;
 
-/** Admin > User Management > Users (/web/index.php/admin/viewSystemUsers) */
 public class AdminUsersPage extends BasePage {
 
     private static final By USER_MANAGEMENT_TAB = By.xpath(

@@ -11,7 +11,6 @@ import org.openqa.selenium.WebDriver;
 import java.io.ByteArrayInputStream;
 import java.nio.charset.StandardCharsets;
 
-/** Puts a screenshot and the page source in the Allure report when a test fails. */
 public final class ScreenshotUtils {
 
     private static final Logger log = LogManager.getLogger(ScreenshotUtils.class);

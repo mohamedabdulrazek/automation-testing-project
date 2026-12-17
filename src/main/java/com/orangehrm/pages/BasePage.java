@@ -13,7 +13,6 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 import java.util.List;
 
-/** Waits shared by all page objects. */
 public abstract class BasePage {
 
     protected final WebDriver driver;

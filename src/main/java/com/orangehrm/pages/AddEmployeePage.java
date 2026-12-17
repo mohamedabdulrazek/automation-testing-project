@@ -6,7 +6,6 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 
-/** PIM > Add Employee (/web/index.php/pim/addEmployee) */
 public class AddEmployeePage extends BasePage {
 
     private static final By FIRST_NAME = By.name("firstName");

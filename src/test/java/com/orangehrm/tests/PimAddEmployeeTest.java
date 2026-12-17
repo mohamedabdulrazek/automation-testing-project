@@ -59,7 +59,6 @@ public class PimAddEmployeeTest extends BaseTest {
     @Story("Add employee end to end")
     @Severity(SeverityLevel.BLOCKER)
     public void addNewEmployeeEndToEnd(Map<String, String> data) {
-        // unique last name, because other people use the same demo database
         String uniqueSuffix = String.valueOf(System.currentTimeMillis()).substring(7);
         String firstName = data.get("firstName");
         String lastName = data.get("lastName") + uniqueSuffix;

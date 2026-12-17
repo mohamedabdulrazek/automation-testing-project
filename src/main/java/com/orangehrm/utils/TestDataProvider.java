@@ -2,7 +2,6 @@ package com.orangehrm.utils;
 
 import org.testng.annotations.DataProvider;
 
-/** DataProviders that read the JSON test data file. */
 public final class TestDataProvider {
 
     @DataProvider(name = "validLoginData")

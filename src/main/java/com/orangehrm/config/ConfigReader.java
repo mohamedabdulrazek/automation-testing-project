@@ -4,7 +4,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
 
-/** Reads config.properties. A -D system property with the same name wins. */
 public final class ConfigReader {
 
     private static final Properties PROPERTIES = new Properties();

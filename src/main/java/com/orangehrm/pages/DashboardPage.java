@@ -4,7 +4,6 @@ import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
-/** /web/index.php/dashboard/index */
 public class DashboardPage extends BasePage {
 
     private static final By BREADCRUMB_MODULE = By.cssSelector(".oxd-topbar-header-breadcrumb h6");

@@ -8,7 +8,6 @@ import org.openqa.selenium.WebDriver;
 import java.util.List;
 import java.util.stream.Collectors;
 
-/** /web/index.php/auth/login */
 public class LoginPage extends BasePage {
 
     private static final By USERNAME = By.name("username");

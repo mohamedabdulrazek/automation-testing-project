@@ -7,7 +7,6 @@ import org.testng.ITestResult;
 
 import java.util.concurrent.atomic.AtomicInteger;
 
-/** Retries a failed test up to 2 times, so a browser hiccup does not fail the run. */
 public class RetryAnalyzer implements IRetryAnalyzer {
 
     private static final Logger log = LogManager.getLogger(RetryAnalyzer.class);

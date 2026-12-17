@@ -10,7 +10,6 @@ import org.openqa.selenium.chrome.ChromeOptions;
 
 import java.time.Duration;
 
-/** Gives every thread its own browser, so the parallel run does not mix sessions. */
 public final class DriverFactory {
 
     private static final Logger log = LogManager.getLogger(DriverFactory.class);
